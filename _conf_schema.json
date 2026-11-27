@@ -1,0 +1,7 @@
+{
+  "kb_id": {
+    "type": "string",
+    "description": "记忆知识库 ID（knowledge_base 下的目录名）",
+    "default": ""
+  }
+}

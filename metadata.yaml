@@ -1,0 +1,8 @@
+name: astrbot_plugin_memory_map
+display_name: 记忆星图
+desc: 让 bot 自查记忆衰减（工具 memory_health），并在 WebUI 里展示 3D 记忆星图与遗忘曲线
+short_desc: 记忆星图 + 遗忘曲线 + 记忆健康度自查
+author: 月璃
+version: 1.1.0
+repo: "https://github.com/yuelisaamaa-source/astrbot_plugin_memory_map"
+astrbot_version: ">=4.16,<5"
